@@ -1,0 +1,12 @@
+# dont want that out there ;-)
+.aws
+aws/config
+aws/credentials
+
+
+# OSX
+.DS_Store
+Icon?
+._*
+.Spotlight-V100
+.Trashes
